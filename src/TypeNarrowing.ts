@@ -29,3 +29,10 @@ function makeSound(animal: Cat | Dog) {
         animal.bark();
     }
 }
+
+
+//animal is Cat
+// This is the important concept!
+// It tells TypeScript:
+// "If this function returns true, treat animal as a Cat."
+// This is called a Type Predicate.
