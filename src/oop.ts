@@ -75,8 +75,9 @@ class EkChai{
 }
 console.log(EkChai.shopName); // returns "Chai corner"
 
-//Abstract classes
 
+//Abstract classes
+//Here is an abstract class called Beverage that has an abstract method called makeBeverage. This method is declared but not implemented in the abstract class. Any class that extends the Beverage class must provide an implementation for the makeBeverage method.
 abstract class Beverage {
     abstract makeBeverage(): void;
 }
